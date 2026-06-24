@@ -1,0 +1,11 @@
+*.pt
+*.zip
+.DS_Store
+
+cache/
+processed/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
